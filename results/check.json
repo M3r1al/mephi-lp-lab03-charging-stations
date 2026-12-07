@@ -1,0 +1,359 @@
+{
+  "Базовый": {
+    "LP": {
+      "spent_million": 44.0,
+      "session_km_day": 350.5165675198265,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 5.684341886080802e-14,
+        "individual_link_violation": 1.1102230246251565e-16
+      }
+    },
+    "MILP": {
+      "spent_million": 44.0,
+      "session_km_day": 380.12776694028173,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    },
+    "Жадный": {
+      "spent_million": 44.0,
+      "session_km_day": 449.96758309933614,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 5.684341886080802e-14,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "Дефицитный": {
+    "LP": {
+      "spent_million": 35.0,
+      "session_km_day": 425.1048292044587,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 4.440892098500626e-16
+      }
+    },
+    "MILP": {
+      "spent_million": 32.0,
+      "session_km_day": 449.96758309933614,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    },
+    "Жадный": {
+      "spent_million": 35.0,
+      "session_km_day": 509.47175888738275,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 1.1368683772161603e-13,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "Стрессовый": {
+    "LP": {
+      "spent_million": 29.000000000000004,
+      "session_km_day": 482.6498396473312,
+      "errors": {
+        "budget_excess": 3.552713678800501e-15,
+        "zone_balance": 2.220446049250313e-16,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 29.0,
+      "session_km_day": 506.96510779666767,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 1.1102230246251565e-16,
+        "forbidden_assignment": 0.0,
+        "box_violation": 2.220446049250313e-16,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 2.220446049250313e-16
+      }
+    },
+    "Жадный": {
+      "spent_million": 27.0,
+      "session_km_day": 716.4817304487117,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 1.1368683772161603e-13,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "Суммарная связка": {
+    "LP": {
+      "spent_million": 21.966666666666665,
+      "session_km_day": 308.58811342752176,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 44.0,
+      "session_km_day": 380.12776694028173,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "Завышенный M": {
+    "LP": {
+      "spent_million": 0.021966666666666666,
+      "session_km_day": 308.58811342752176,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 4.440892098500626e-16,
+        "objective_error": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 44.0,
+      "session_km_day": 380.12776694028173,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "10 площадок": {
+    "LP": {
+      "spent_million": 31.0,
+      "session_km_day": 768.7068631138686,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 1.1368683772161603e-13,
+        "individual_link_violation": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 30.0,
+      "session_km_day": 775.7129319643284,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 1.1368683772161603e-13,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "20 площадок": {
+    "LP": {
+      "spent_million": 62.0,
+      "session_km_day": 556.4423090268699,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 60.0,
+      "session_km_day": 557.7914740740238,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "40 площадок": {
+    "LP": {
+      "spent_million": 124.0,
+      "session_km_day": 747.3197732803508,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 122.0,
+      "session_km_day": 748.2694624042383,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 1.1368683772161603e-13,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "Дерево / По каждой зоне": {
+    "LP": {
+      "spent_million": 61.99999999999999,
+      "session_km_day": 5334.835244546788,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 9.094947017729282e-13,
+        "individual_link_violation": 1.1102230246251565e-16
+      }
+    },
+    "MILP": {
+      "spent_million": 62.0,
+      "session_km_day": 5357.958332735897,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    },
+    "Корневой план": {
+      "spent_million": 62.0,
+      "session_km_day": 5357.958332735897,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 0.0
+      }
+    }
+  },
+  "Дерево / Суммарная связка": {
+    "LP": {
+      "spent_million": 19.202917341124415,
+      "session_km_day": 2958.705721815325,
+      "errors": {
+        "budget_excess": 0.0,
+        "zone_balance": 0.0,
+        "forbidden_assignment": 0.0,
+        "box_violation": 0.0,
+        "big_m_violation": 4.440892098500626e-16,
+        "objective_error": 0.0
+      }
+    },
+    "MILP": {
+      "spent_million": 62.000000000000014,
+      "session_km_day": 5357.958332735898,
+      "errors": {
+        "budget_excess": 1.4210854715202004e-14,
+        "zone_balance": 1.5543122344752192e-15,
+        "forbidden_assignment": 0.0,
+        "box_violation": 1.5543122344752192e-15,
+        "big_m_violation": 4.263256414560601e-14,
+        "objective_error": 0.0,
+        "individual_link_violation": 7.105427357601002e-16,
+        "integrality": 1.5543122344752192e-15
+      }
+    },
+    "Корневой план": {
+      "spent_million": 62.000000000000014,
+      "session_km_day": 5394.129814951166,
+      "errors": {
+        "budget_excess": 1.4210854715202004e-14,
+        "zone_balance": 8.215650382226158e-15,
+        "forbidden_assignment": 0.0,
+        "box_violation": 1.9984014443252818e-15,
+        "big_m_violation": 0.0,
+        "objective_error": 0.0,
+        "individual_link_violation": 0.0,
+        "integrality": 6.311736003826422e-15
+      }
+    }
+  }
+}
