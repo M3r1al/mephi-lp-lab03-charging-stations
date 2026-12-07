@@ -1,0 +1,232 @@
+{
+  "seed": 10226,
+  "sites": [
+    {
+      "id": "P01",
+      "xy_km": [
+        3.31,
+        8.43
+      ],
+      "cost_million": 8
+    },
+    {
+      "id": "P02",
+      "xy_km": [
+        7.59,
+        1.07
+      ],
+      "cost_million": 9
+    },
+    {
+      "id": "P03",
+      "xy_km": [
+        4.73,
+        4.87
+      ],
+      "cost_million": 6
+    },
+    {
+      "id": "P04",
+      "xy_km": [
+        3.63,
+        8.13
+      ],
+      "cost_million": 6
+    },
+    {
+      "id": "P05",
+      "xy_km": [
+        5.82,
+        1.33
+      ],
+      "cost_million": 12
+    },
+    {
+      "id": "P06",
+      "xy_km": [
+        4.78,
+        4.84
+      ],
+      "cost_million": 7
+    },
+    {
+      "id": "P07",
+      "xy_km": [
+        7.8,
+        3.49
+      ],
+      "cost_million": 7
+    },
+    {
+      "id": "P08",
+      "xy_km": [
+        2.25,
+        9.45
+      ],
+      "cost_million": 8
+    },
+    {
+      "id": "P09",
+      "xy_km": [
+        0.03,
+        4.24
+      ],
+      "cost_million": 8
+    },
+    {
+      "id": "P10",
+      "xy_km": [
+        5.51,
+        5.34
+      ],
+      "cost_million": 6
+    },
+    {
+      "id": "P11",
+      "xy_km": [
+        7.89,
+        8.56
+      ],
+      "cost_million": 8
+    },
+    {
+      "id": "P12",
+      "xy_km": [
+        5.0,
+        3.79
+      ],
+      "cost_million": 11
+    },
+    {
+      "id": "P13",
+      "xy_km": [
+        9.42,
+        3.86
+      ],
+      "cost_million": 12
+    },
+    {
+      "id": "P14",
+      "xy_km": [
+        3.11,
+        1.76
+      ],
+      "cost_million": 10
+    },
+    {
+      "id": "P15",
+      "xy_km": [
+        2.84,
+        5.22
+      ],
+      "cost_million": 9
+    }
+  ],
+  "zones": [
+    {
+      "id": "Z01",
+      "xy_km": [
+        8.78,
+        8.11
+      ],
+      "sessions_day": 34
+    },
+    {
+      "id": "Z02",
+      "xy_km": [
+        5.5,
+        2.11
+      ],
+      "sessions_day": 17
+    },
+    {
+      "id": "Z03",
+      "xy_km": [
+        7.9,
+        0.18
+      ],
+      "sessions_day": 17
+    },
+    {
+      "id": "Z04",
+      "xy_km": [
+        8.98,
+        8.09
+      ],
+      "sessions_day": 42
+    },
+    {
+      "id": "Z05",
+      "xy_km": [
+        2.38,
+        4.72
+      ],
+      "sessions_day": 23
+    },
+    {
+      "id": "Z06",
+      "xy_km": [
+        9.72,
+        3.99
+      ],
+      "sessions_day": 32
+    },
+    {
+      "id": "Z07",
+      "xy_km": [
+        9.34,
+        6.0
+      ],
+      "sessions_day": 21
+    },
+    {
+      "id": "Z08",
+      "xy_km": [
+        7.47,
+        9.41
+      ],
+      "sessions_day": 31
+    },
+    {
+      "id": "Z09",
+      "xy_km": [
+        3.21,
+        6.27
+      ],
+      "sessions_day": 22
+    },
+    {
+      "id": "Z10",
+      "xy_km": [
+        0.45,
+        3.16
+      ],
+      "sessions_day": 60
+    }
+  ],
+  "radius_km": 5.2,
+  "budgets_million": {
+    "Базовый": 44,
+    "Дефицитный": 35,
+    "Стрессовый": 29
+  },
+  "branching_case": {
+    "sites": 60,
+    "zones": 110,
+    "budget": 62
+  },
+  "scales": [
+    [
+      10,
+      7
+    ],
+    [
+      20,
+      14
+    ],
+    [
+      40,
+      28
+    ]
+  ]
+}

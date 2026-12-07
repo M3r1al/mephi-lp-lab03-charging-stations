@@ -1,0 +1,5 @@
+# CPython 3.12.13. В использованной сборке SciPy решатель HiGHS 1.12.0
+# (баннер версии записан в results/solver.log каждой работы).
+numpy==2.4.3
+scipy==1.17.1
+matplotlib==3.10.9
